@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Use this metadata to cite the release."
+title: "Unbounded bordism complexity for a fixed incoming torus"
+type: software
+authors:
+  - name: DannyExperiments
+repository-code: "https://github.com/DannyExperiments/fixed-target-torus-bordism-complexity"
+preferred-citation:
+  type: article
+  title: "Unbounded bordism complexity for a fixed incoming torus"
+  authors:
+    - name: DannyExperiments

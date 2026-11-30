@@ -1,0 +1,73 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[a4paper,margin=0.78in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+\DeclareFontShape{OT1}{cmr}{bx}{n}{<5><6><7><8><9><10><10.95><12><14.4><17.28><20.74><24.88> cmbx10}{}
+\DeclareFontShape{OML}{cmm}{m}{it}{<5><6><7><8> cmmi8 <9> cmmi9 <10><10.95><12><14.4><17.28><20.74><24.88> cmmi10}{}
+\DeclareFontShape{OMS}{cmsy}{m}{n}{<5><6><7><8> cmsy8 <9> cmsy9 <10><10.95><12><14.4><17.28><20.74><24.88> cmsy10}{}
+\newtheorem{theorem}{Theorem}
+\raggedbottom
+\title{Unbounded bordism complexity for a fixed incoming torus}
+\date{30 November 2026}
+\begin{document}
+\begin{abstract}Can the complexity of a bordism over the prescribed group be bounded by a dimensional constant times the boundary complexity? A fixed torus admits null-bordant maps whose bordisms need arbitrarily many simplices, even without orientability.\end{abstract}
+\maketitle
+\section{A fixed incoming manifold}
+Question 1.2 of Cha and Lim \cite{source} asks for a linear bound on the
+complexity of a bordism over the given group to a trivial end. The
+constant may depend on the dimension, uniformly in the group and map.
+Write complexity for total simplex count in a PL triangulation.
+\begin{theorem}
+For every $n\ge2$ the fixed incoming torus $T^n$ admits null-bordant
+maps such that every PL bordism over the prescribed group to a trivial
+end has at least $2g+n-1$ simplices, for arbitrarily large $g$.
+The least complexity is $\Theta_n(g)$, even allowing unoriented bordisms.
+\end{theorem}
+Let $S_g$ be the orientable genus-$g$ compact surface with one boundary
+component. The product $Y=S_g\times T^{n-1}$ is aspherical, with
+$\pi_1Y=F_{2g}\times\mathbb Z^{n-1}$. Use $Y$ as the classifying
+space. Include its boundary torus by $f:T^n\to Y$.
+The identity on $Y$ bounds $f$ in the oriented PL category. A nonempty
+trivial end can also be obtained by collapsing a small interior ball
+to a point on a slightly smaller ball and excising the smaller ball.
+\section{Relative degree}
+Take any such bordism $W$ to a trivial end $N$. By a boundary homotopy
+fixing the incoming torus, arrange that $N$ maps constantly to a
+boundary point of $Y$. This uses the collar of $\partial W$ and
+connectedness of $Y$, and gives a map of pairs $F$.
+Use mod-two coefficients throughout. Under the boundary map,
+$F_*[W,\partial W]$ maps to $[\partial Y]$: the incoming restriction
+has degree one and the positive-dimensional constant outgoing maps
+contribute zero. The top relative group of $Y$ is one-dimensional and
+its boundary generator is nonzero in $H_n(\partial Y)$. Thus
+$F_*[W,\partial W]=[Y,\partial Y]$.
+For nonzero $\alpha\in H^1(Y)$, choose $\beta\in H^n(Y,\partial Y)$
+by Poincar\'e--Lefschetz duality so that
+\[
+  1=\langle\alpha\smile\beta,[Y,\partial Y]\rangle
+   =\langle F^*\alpha\smile F^*\beta,[W,\partial W]\rangle .
+\]
+Consequently $F^*$ injects in degree one. The target has first Betti
+number $2g+n-1$. The dimension of the simplicial one-cochains of
+any triangulated $W$ is at least this number. The incoming torus
+has a fixed triangulation, independent of $g$. Conversely a polygonal
+presentation gives $S_g$ a triangulation of linear size, and subdivision
+of its product with a fixed torus gives the matching upper bound.
+\section{One countably generated group}
+Embedding the first $2g$ free generators into $F_\infty$ and killing
+all others gives a split inclusion of the target groups after taking
+the torus factor. A bordism over the single group
+$F_\infty\times\mathbb Z^{n-1}$ would compose with this retraction to
+give a bordism of the same complexity over the finite-rank target.
+The lower bound persists. No fixed finitely generated target is required
+for the original question.
+
+\section*{Verification and disclosure}
+The proof and prior-work comparison were reviewed internally with AI assistance.
+The accompanying Lean file verifies the abstract zero-kernel deduction from the duality pairing. The finite checks are diagnostics.
+The paper has not undergone external peer review.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

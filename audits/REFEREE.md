@@ -1,0 +1,3 @@
+# Mathematical review
+
+Choose Y=S_(g,1)×T^(n−1), an aspherical (n+1)-manifold with one boundary torus. Move the trivial outgoing map to a boundary point using a collar, fixing the incoming component. Relative fundamental class in mod-2 homology maps to the target class because the boundary map sends it to the nonzero boundary generator. Cup pairing forces H^1(Y) to inject into H^1(W), regardless of W’s orientability. Thus any triangulation has at least 2g+n−1 edges, while M itself stays fixed. The product triangulation provides the matching order. This uses the source's original target group and does not counter a theorem permitting enlargement.
